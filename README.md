@@ -86,4 +86,14 @@ Kod tabanı sorumlulukların ayrılması (Separation of Concerns) prensibine gö
 
 &#x20;  git clone [https://github.com/Feleknazsnl/YMH219-Translator.git](https://github.com/Feleknazsnl/YMH219-Translator.git)
 
+---
+
+## Ekran Görüntüleri
+
+### Başarılı Çeviri
+![Başarılı Çeviri](basarili-ceviri.png)
+
+### Hata Durumu
+![Hata Durumu](hata-durumu.png)
+
 
