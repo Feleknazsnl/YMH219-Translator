@@ -88,7 +88,15 @@ git clone https://github.com/Feleknazsnl/YMH219-Translator.git
 
 
 
-**Öğrenci Adı Soyadı:** FELEKNAZ SANLİ  
+## Bilinen Sınırlamalar / Geliştirme Notları
+
+* Çeviri işlemleri ücretsiz MyMemory Translation API servisine bağlı çalıştığından, kullanım sınırları, ağ kesintileri veya dış servis yanıt gecikmeleri çeviri sonucunu etkileyebilir.
+* Harici üçüncü parti çeviri veya önbellekleme kütüphanesi kullanılmadığı için çeviri geçmişi kalıcı olarak saklanmamaktadır.
+* İleride çeviri geçmişi listeleme, panoya kopyalama ve ek dil/arayüz geliştirmeleri yapılabilir.
+
+
+
+**Öğrenci Adı Soyadı:** Feleknaz Sanli
 
 **Öğrenci Numarası:** 240541039  
 
