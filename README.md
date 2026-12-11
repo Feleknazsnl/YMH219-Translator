@@ -78,13 +78,10 @@ Kod tabanı sorumlulukların ayrılması (Separation of Concerns) prensibine gö
 
 ## Kurulum ve Çalıştırma Adımları
 
+1. Depoyu yerel makineye klonla:
 
-
-1\. Depoyu yerel makineye klonla:
-
-&#x20;  ```bash
-
-&#x20;  git clone [https://github.com/Feleknazsnl/YMH219-Translator.git](https://github.com/Feleknazsnl/YMH219-Translator.git)
+```bash
+git clone https://github.com/Feleknazsnl/YMH219-Translator.git
 
 ---
 
