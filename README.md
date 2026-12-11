@@ -100,6 +100,5 @@ git clone https://github.com/Feleknazsnl/YMH219-Translator.git
 
 **Öğrenci Numarası:** 240541039  
 
-**Ders:** Nesne Tabanlı Programlama (YMH219) — Ek Uygulama Ödevi  
-
+**Ders:** Nesne Tabanlı Programlama (YMH219)
 
