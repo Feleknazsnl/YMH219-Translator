@@ -2,14 +2,6 @@
 
 
 
-**Öğrenci Adı Soyadı:** FELEKNAZ SANLİ  
-
-**Öğrenci Numarası:** 240541039  
-
-**Ders:** Nesne Tabanlı Programlama (YMH219) — Ek Uygulama Ödevi  
-
-
-
 Bu proje, nesne tabanlı programlama ilkelerine uygun olarak modüler yapıda geliştirilmiş bir **C# Windows Forms (.NET)** çok dilli çeviri masaüstü uygulamasıdır. Uygulama, seçilen kaynak ve hedef dil çiftine göre metinleri asenkron olarak çevirir, yanıtları veri modellerine dönüştürür ve ağ, servis veya kullanıcı girdisi kaynaklı durumları kontrollü bir şekilde yönetir.
 
 
@@ -93,5 +85,13 @@ git clone https://github.com/Feleknazsnl/YMH219-Translator.git
 
 ### Hata Durumu
 ![Hata Durumu](hata-durumu.png)
+
+
+
+**Öğrenci Adı Soyadı:** FELEKNAZ SANLİ  
+
+**Öğrenci Numarası:** 240541039  
+
+**Ders:** Nesne Tabanlı Programlama (YMH219) — Ek Uygulama Ödevi  
 
 
